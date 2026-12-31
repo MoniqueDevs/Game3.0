@@ -8,10 +8,4 @@ const firebaseConfig = {
   appId: "1:876904458101:web:2486aaf6f13abfce8cd53c",
   measurementId: "G-NLB0YX8886"
 
-  "usuarios": {
-  "$uid": {
-    ".read": "auth != null && auth.uid === $uid",
-    ".write": "auth != null && auth.uid === $uid"
-  }
-}
 };
